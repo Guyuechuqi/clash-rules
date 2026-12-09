@@ -1,6 +1,5 @@
 # Zhezhi
-DOMAIN-SUFFIX,origamiart.uk
-DOMAIN-SUFFIX,zhezhi.art
+DOMAIN-SUFFIX,origamiart.fun
 
 # Shiguang
 DOMAIN-SUFFIX,lightting.net
@@ -22,9 +21,6 @@ DOMAIN-SUFFIX,lyezi.cc
 # Yezi
 DOMAIN-SUFFIX,lyezi.xyz
 
-# Erlou
-DOMAIN-SUFFIX,huangmin.cc.cd
-
 # Vody
 DOMAIN-SUFFIX,trevely.de5.net
 
@@ -33,9 +29,6 @@ DOMAIN-SUFFIX,okemby.org
 
 # NYA
 DOMAIN-SUFFIX,bangumi.ca
-
-# Yicimaigou
-DOMAIN-SUFFIX,itsmygo.tv
 
 # Linjing
 DOMAIN-SUFFIX,liminalnet.com
@@ -46,13 +39,6 @@ DOMAIN-SUFFIX,etflix.lol
 
 # Micu
 DOMAIN-SUFFIX,micu.hk
-
-# Menbao/Laoyouji
-# DOMAIN-SUFFIX,dpdns.org
-
-# Laoyouji
-DOMAIN-SUFFIX,605305.xyz
-DOMAIN-SUFFIX,033388.xyz
 
 # Feiyue
 DOMAIN-SUFFIX,sfcj.org
@@ -72,9 +58,6 @@ DOMAIN-SUFFIX,chapanda.site
 
 # Nayovo
 DOMAIN-SUFFIX,007.us.kg
-
-# BBEmby
-DOMAIN-SUFFIX,bbqwq.com
 
 # SuiYing
 DOMAIN-SUFFIX,qutama.de
