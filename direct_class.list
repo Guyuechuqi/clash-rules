@@ -4,14 +4,10 @@ DOMAIN-SUFFIX,haosao.de
 DOMAIN-SUFFIX,kingba.com
 
 # Yuchu
-DOMAIN-KEYWORD,yusen
+DOMAIN-KEYWORD,yuchu
 
 # Suishipaolu
 DOMAIN-SUFFIX,kingemby.com
-
-# Erlou
-DOMAIN-SUFFIX,585820.xyz
-DOMAIN-SUFFIX,guangyacdn.com
 
 # Lewa
 DOMAIN-SUFFIX,taotu.ink
@@ -24,10 +20,6 @@ DOMAIN-SUFFIX,cmecloud.cn
 
 # CCEmby
 DOMAIN-SUFFIX,bdzybf22.com
-
-# 9527
-DOMAIN-SUFFIX,fmao.eu.org
-DOMAIN-SUFFIX,9ll.kdns.fr
 
 # ChenYu
 DOMAIN-SUFFIX,dylan.xin
